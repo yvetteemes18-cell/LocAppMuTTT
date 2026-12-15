@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="home_greeting">¡Hola, %1$s!</string>
+    <string name="home_subtitle">¿Todo listo para tu próxima aventura?</string>
+    <string name="home_plan">Planificar viaje</string>
+    <string name="home_import">Importar reserva</string>
+    <string name="home_count_prefix">Tienes</string>
+    <string name="home_count_suffix">viajes planificados</string>
+    <string name="home_tip">Consejo: toca <b>Planificar viaje</b> para crear un nuevo itinerario.</string>
+    <string name="home_your_trips">Tus viajes</string>
+    <string name="home_empty">Todavía no hay viajes.</string>
+    <string name="coming_soon">Próximamente</string>
+
+    <string name="trip_type_city">Ciudad</string>
+    <string name="trip_type_beach">Playa</string>
+    <string name="trip_type_mountain">Montaña</string>
+    <string name="trip_word">viaje</string>
+
+    <plurals name="days_left">
+        <item quantity="one">Queda %d día</item>
+        <item quantity="other">Quedan %d días</item>
+    </plurals>
+
+    <string name="trip_dates_label">Fechas:</string>
+    <string name="trip_budget_label">Presupuesto:</string>
+    <string name="trip_added_by">%1$s ha añadido %2$s a este viaje</string>
+    <string name="trip_reminder">¡No olvides el pasaporte!</string>
+    <string name="trip_baggage">Consulta las normas de equipaje de la aerolínea antes de hacer la maleta.</string>
+    <string name="trip_food">Comida y bebidas</string>
+    <string name="trip_where_to_stay">Dónde alojarse</string>
+    <string name="trip_book">Reservar</string>
+    <string name="trip_booked">Solicitud enviada al hotel.</string>
+    <string name="trip_what_to_see">Qué ver</string>
+    <string name="status_open">Abierto</string>
+    <string name="trip_delete">Eliminar viaje</string>
+    <string name="trip_empty">Selecciona un viaje en la pestaña Inicio.</string>
+
+    <string name="dialog_delete_title">¿Eliminar viaje?</string>
+    <string name="dialog_delete_message">Se eliminará %1$s junto con todas sus notas.</string>
+    <string name="dialog_delete_confirm">Eliminar</string>
+    <string name="dialog_cancel">Cancelar</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_backup">Crear copias de seguridad de fotos con datos móviles</string>
+    <string name="settings_units">Unidades de distancia</string>
+    <string-array name="units">
+        <item>Kilómetros</item>
+        <item>Millas</item>
+    </string-array>
+    <string name="settings_language_note">TripNote utiliza el idioma de tu dispositivo.</string>
+    <string name="settings_save">Guardar</string>
+    <string name="settings_version">Versión %1$s</string>
+
+    <string name="tab_home">Inicio</string>
+    <string name="tab_trip">Viaje</string>
+    <string name="tab_settings">Ajustes</string>
+
+</resources>
