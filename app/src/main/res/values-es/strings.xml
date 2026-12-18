@@ -22,7 +22,7 @@
         <item quantity="other">Quedan %d días</item>
     </plurals>
 
-    <string name="trip_dates_label">Fechas:</string>
+    <string name="trip_dates_label">Fecha:</string>
     <string name="trip_budget_label">Presupuesto:</string>
     <string name="trip_added_by">%1$s ha añadido %2$s a este viaje</string>
     <string name="trip_reminder">¡No olvides el pasaporte!</string>
