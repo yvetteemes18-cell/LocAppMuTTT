@@ -3,7 +3,7 @@
 
     <string name="home_greeting">¡Hola, %1$s!</string>
     <string name="home_subtitle">¿Todo listo para tu próxima aventura?</string>
-    <string name="home_plan">Planificar</string>
+    <string name="home_plan">Planificar viaje</string>
     <string name="home_import">Importar</string>
     <string name="home_count_prefix">Tienes</string>
     <string name="home_count_suffix">viajes planificados</string>
